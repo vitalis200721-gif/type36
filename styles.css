@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  min-height: 500px;
+  background-image: url("./assets/cucumber.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+header {
+  align-items: center;
+  justify-content: space-between;
+  padding: 55px 5rem;
+  height: 120px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f5f3f3;
+}
+
+h2 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  font-size: 60px;
+}
+
+
+.center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  text-align: center;
+  font-size: 80px;
+  color: #080808; 
+}
+
+.center-text button {
+  font-size: 24px;   
+  padding: 20px 50px; 
+  width: 300px;      
+  height: 80px;      
+  cursor: pointer;
+  color: orangered;
+}
+
+section.section-about {
+  width: 100%;
+  padding: 120px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.section-about .section-inner {
+  max-width: 700px;
+}
+
+.section-about h3 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.section-about p {
+  font-size: 24px;
+  line-height: 1.5;
+  color: #444;
+}
+
+
+.image-row {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+}
+
+.image-box {
+  text-align: center;
+}
+
+.image-box img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.image-box .title {
+  margin-top: 10px;
+  font-size: 25px;
+  color: #333;
+}
+
+.image-box .price {
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #111;
+}
+
+.quantity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.quantity button {
+  width: 35px;
+  height: 35px;
+  font-size: 24px;
+  cursor: pointer;
+  border: 1px solid #444;
+  background: white;
+  border-radius: 6px;
+}
+
+.quantity .number {
+  font-size: 20px;
+  width: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  margin-top: 15px;
+  padding: 12px 40px;
+  font-size: 18px;
+  border: none;
+  background: #ff7a00;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.add-to-cart:hover {
+  background: #e36800;
+}
+section {
+    position: relative;
+    width: 100%;
+    height: 900px;
+}
+
+section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.feature-section {
+    width: 100%;
+    padding: 100px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.feature-section h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.feature-section p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.feature-section .learn-more-btn {
+    padding: 15px 40px;
+    font-size: 18px;
+    border: none;
+    background: #ff7a00;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 50px;
+}
+
+.feature-section .feature-images {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.feature-section .feature-box img {
+    width: 300px;
+    height: 300px;
+}
+
+
+.site-footer {
+    width: 100%;
+    background-color: #ee7a37;
+    color: white;
+    padding: 100px 20px;
+}
+
+.site-footer .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 18px;
+}
+
+.site-footer .footer-content .credit a {
+    color: #f0ebe7;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.site-footer .footer-content .credit a:hover {
+    color: #eeeff5;
+}
+
+
+
+
+
+
+
